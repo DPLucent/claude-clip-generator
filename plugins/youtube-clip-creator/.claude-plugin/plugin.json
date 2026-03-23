@@ -1,0 +1,8 @@
+{
+  "name": "youtube-clip-creator",
+  "description": "Turn any YouTube video into 5 short-form vertical clips (TikTok/Reels/Shorts) with hook overlays, word-level captions with active-word highlighting, and social media captions.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Raylight"
+  }
+}

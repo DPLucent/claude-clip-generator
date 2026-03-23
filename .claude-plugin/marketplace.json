@@ -1,0 +1,17 @@
+{
+  "name": "dplucent-clip-generator",
+  "owner": {
+    "name": "DPLucent"
+  },
+  "metadata": {
+    "description": "YouTube → short-form vertical clips (TikTok/Reels/Shorts) with hooks, captions, and social copy."
+  },
+  "plugins": [
+    {
+      "name": "youtube-clip-creator",
+      "source": "./plugins/youtube-clip-creator",
+      "description": "Turn any YouTube video into 5 short-form vertical clips with hook overlays, word-level captions with active-word highlighting, and social media captions.",
+      "repository": "https://github.com/DPLucent/claude-clip-generator.git"
+    }
+  ]
+}
